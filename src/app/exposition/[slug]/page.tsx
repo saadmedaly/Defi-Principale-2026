@@ -80,6 +80,7 @@ export default async function ExpositionDetailPage({ params }: ExpositionPagePro
             alt={exhibit.title}
             fill
             priority
+            loading="eager"
             className="object-cover"
             sizes="100vw"
           />

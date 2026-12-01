@@ -19,6 +19,7 @@ export default function HomePage() {
           alt="Miroir primaire doré du télescope spatial James-Webb, symbole du seuil d'entrée du musée"
           fill
           priority
+          loading="eager"
           className="object-cover"
           sizes="100vw"
         />

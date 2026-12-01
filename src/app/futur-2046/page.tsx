@@ -19,6 +19,7 @@ export default function Futur2046Page() {
           alt="Dômes biosphériques évoquant le pavillon prospectif du musée en 2046"
           fill
           priority
+          loading="eager"
           className="object-cover"
           sizes="100vw"
         />
