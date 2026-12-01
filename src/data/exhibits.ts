@@ -54,7 +54,7 @@ export const exhibits: Exhibit[] = [
     category: "espace",
     description:
       "L'observatoire LIGO détecte pour la première fois les ondes gravitationnelles prédites par Einstein, un siècle plus tôt, ouvrant une nouvelle fenêtre d'observation de l'univers.",
-    image: "/images/exhibits/galerie-espace.jpg",
+    image: "/images/exhibits/exhibit-ondes-gravitationnelles.jpg",
     status: "verifiee",
   },
   {
@@ -76,7 +76,7 @@ export const exhibits: Exhibit[] = [
     category: "medecine",
     description:
       "Le déploiement à grande échelle des vaccins à ARN messager démontre la rapidité et la souplesse de cette plateforme face à une crise sanitaire mondiale.",
-    image: "/images/exhibits/galerie-medecine.jpg",
+    image: "/images/exhibits/exhibit-vaccins-arnm.jpg",
     status: "verifiee",
   },
   {
@@ -120,7 +120,7 @@ export const exhibits: Exhibit[] = [
     category: "energie",
     description:
       "Le National Ignition Facility obtient pour la première fois un gain net d'énergie lors d'une réaction de fusion, un jalon majeur vers une énergie de fusion viable.",
-    image: "/images/exhibits/galerie-energie.jpg",
+    image: "/images/exhibits/exhibit-fusion-nif.jpg",
     status: "verifiee",
   },
   {
