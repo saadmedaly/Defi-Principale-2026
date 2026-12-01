@@ -166,7 +166,7 @@ export const exhibits: Exhibit[] = [
     category: "ia",
     description:
       "Une intelligence artificielle scientifique frugale et auditable fonctionne sur des infrastructures énergétiquement sobres, réduisant drastiquement son empreinte carbone.",
-    image: "/images/exhibits/galerie-ia.jpg",
+    image: "/images/exhibits/exhibit-informatique-frugale.jpg",
     status: "prospective",
     ancrage:
       "Prolonge les recherches actuelles sur la sobriété computationnelle et l'explicabilité des modèles d'intelligence artificielle.",
@@ -179,7 +179,7 @@ export const exhibits: Exhibit[] = [
     category: "medecine",
     description:
       "La bio-impression de tissus fonctionnels devient une pratique clinique courante, ouvrant la voie à des greffons personnalisés produits à la demande.",
-    image: "/images/exhibits/galerie-medecine.jpg",
+    image: "/images/exhibits/exhibit-bio-impression.jpg",
     status: "prospective",
     ancrage:
       "Fait suite aux avancées actuelles en ingénierie tissulaire et en impression 3D de biomatériaux.",
@@ -192,7 +192,7 @@ export const exhibits: Exhibit[] = [
     category: "espace",
     description:
       "Un observatoire international installé sur la face cachée de la Lune profite de son silence radioélectrique pour sonder les confins de l'univers.",
-    image: "/images/exhibits/galerie-espace.jpg",
+    image: "/images/exhibits/exhibit-observatoire-lunaire.jpg",
     status: "prospective",
     ancrage:
       "S'inscrit dans la continuité des programmes lunaires internationaux et des projets d'astronomie radio actuels.",
