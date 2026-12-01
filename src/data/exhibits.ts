@@ -9,7 +9,7 @@ export const exhibits: Exhibit[] = [
     category: "progres-humain",
     description:
       "Consolidation des communs numériques libres : encyclopédies collaboratives, logiciels ouverts et licences Creative Commons installent un nouveau rapport au savoir partagé.",
-    image: "/images/exhibits/galerie-progres-humain.jpg",
+    image: "/images/exhibits/exhibit-communs-numeriques.jpg",
     status: "verifiee",
   },
   {
@@ -98,7 +98,7 @@ export const exhibits: Exhibit[] = [
     category: "progres-humain",
     description:
       "L'UNESCO adopte un cadre normatif mondial pour la science ouverte, encourageant le partage des données et des publications scientifiques.",
-    image: "/images/exhibits/galerie-progres-humain.jpg",
+    image: "/images/exhibits/exhibit-science-ouverte-unesco.jpg",
     status: "verifiee",
   },
   {
@@ -131,7 +131,7 @@ export const exhibits: Exhibit[] = [
     category: "environnement",
     description:
       "Un accord international inédit encadre la protection de la biodiversité dans les eaux internationales, au-delà des juridictions nationales.",
-    image: "/images/exhibits/galerie-environnement.jpg",
+    image: "/images/exhibits/exhibit-traite-haute-mer.jpg",
     status: "verifiee",
   },
   {
@@ -142,7 +142,7 @@ export const exhibits: Exhibit[] = [
     category: "progres-humain",
     description:
       "L'équipe CodeNuit inaugure le musée numérique lors de La Nuit de l'Info, point de bascule entre la mémoire vérifiée et la prospective scientifique.",
-    image: "/images/exhibits/galerie-progres-humain.jpg",
+    image: "/images/exhibits/exhibit-ouverture-musee.jpg",
     status: "verifiee",
   },
   {
