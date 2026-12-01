@@ -65,7 +65,7 @@ export const exhibits: Exhibit[] = [
     category: "energie",
     description:
       "La chute rapide des coûts du photovoltaïque transforme le solaire en source d'énergie compétitive à l'échelle mondiale.",
-    image: "/images/exhibits/galerie-energie.jpg",
+    image: "/images/exhibits/exhibit-photovoltaique.jpg",
     status: "verifiee",
   },
   {
@@ -87,7 +87,7 @@ export const exhibits: Exhibit[] = [
     category: "ia",
     description:
       "AlphaFold 2 résout en grande partie le problème du repliement des protéines, accélérant la recherche biomédicale et la conception de nouveaux traitements.",
-    image: "/images/exhibits/galerie-ia.jpg",
+    image: "/images/exhibits/exhibit-alphafold2.jpg",
     status: "verifiee",
   },
   {
@@ -153,7 +153,7 @@ export const exhibits: Exhibit[] = [
     category: "energie",
     description:
       "Des réseaux électriques s'appuient sur des technologies de stockage à base de minéraux abondants pour stabiliser l'intégration massive des énergies renouvelables.",
-    image: "/images/exhibits/galerie-energie.jpg",
+    image: "/images/exhibits/exhibit-reseaux-stockage-mineral.jpg",
     status: "prospective",
     ancrage:
       "S'appuie sur les progrès actuels du stockage par batteries et sur la recherche en matériaux abondants et peu coûteux.",

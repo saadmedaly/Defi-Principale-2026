@@ -11,6 +11,9 @@ Les visuels générés par Google Stitch (`lh3.googleusercontent.com/aida/...`) 
 | `public/images/exhibits/exhibit-ondes-gravitationnelles.jpg` | Détecteur LIGO (vue partielle d'un bras de l'interféromètre) | NASA/Goddard Space Flight Center | Domaine public | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:LIGO-NASA-Goddard_Space_Flight_Center.jpg) |
 | `public/images/exhibits/exhibit-vaccins-arnm.jpg` | Fiole du vaccin Pfizer-BioNTech, Walter Reed National Military Medical Center, 14 décembre 2020 | Lisa Ferdinando / U.S. Secretary of Defense | Domaine public | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Pfizer-BioNTech_COVID-19_vaccine_(2020)_B.jpg) |
 | `public/images/exhibits/exhibit-fusion-nif.jpg` | Chambre cible du National Ignition Facility (fusion par confinement inertiel) | Lawrence Livermore National Security, LLC / Lawrence Livermore National Laboratory | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:National_Ignition_Facility%27s_target_chamber.jpg) |
+| `public/images/exhibits/exhibit-photovoltaique.jpg` | Champ de panneaux solaires, CSIRO Energy Centre | CSIRO (Commonwealth Scientific and Industrial Research Organisation) | CC BY 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2141_Solar_Array_at_the_CSIRO_Energy_Centre.jpg) |
+| `public/images/exhibits/exhibit-alphafold2.jpg` | Illustration scientifique d'une structure protéique en ruban (NIH BioArt) | NIH BioArt / National Institutes of Health | Domaine public | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Protein_Ribbon_(NIH_BioArt_727_-_791023).png) |
+| `public/images/exhibits/exhibit-reseaux-stockage-mineral.jpg` | Pylône de transport d'électricité haute tension *(image générique de réseau électrique ; aucune installation de stockage minéral réelle n'existe à ce jour, la technologie étant prospective)* | Foto3821 (Wikimedia Commons) | CC0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Electric_transmission_power_tower.jpg) |
 | `public/images/exhibits/exhibit-crispr-detail.jpg` *(non utilisé)* | Structure de l'ADN en double hélice | Mediran / Commons contributors | Domaine public | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA-structure-and-bases.png) |
 | `public/images/exhibits/galerie-medecine.jpg` | Structure de l'ADN en double hélice | Mediran / Commons contributors | Domaine public | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA-structure-and-bases.png) |
 | `public/images/exhibits/galerie-ia.jpg` | Schéma d'un réseau de neurones profond | Sven Behnke | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg) |
@@ -24,7 +27,19 @@ Les visuels générés par Google Stitch (`lh3.googleusercontent.com/aida/...`) 
 
 Aucune image de substitution satisfaisante n'a dû être omise : un visuel a été trouvé pour chaque emplacement utilisé dans l'application. Les URL Stitch d'origine restent visibles dans l'export de référence conservé sous `../stitch_mus_e_des_r_ussites_de_l_humanit/` et `../stitch_export_BACKUP/` (non modifiés), à titre de mémoire de la composition et de l'éclairage visés.
 
-Les 18 expositions ne disposent pas encore chacune de sa propre image distincte : certaines catégories (IA, énergie, médecine, espace) partagent encore une image entre plusieurs expositions non apparentées. Deux passes de remplacement ont été effectuées à ce jour (6 expositions sur 18, plus la page d'accueil) : page d'accueil, CRISPR-Cas9 et Architecture Transformer lors de la première passe ; ondes gravitationnelles, vaccins ARNm et gain net de fusion (NIF) lors de la deuxième. Le remplacement complet reste à faire exposition par exposition pour les 12 expositions restantes.
+Les 18 expositions ne disposent pas encore chacune de sa propre image distincte : les catégories médecine, IA et espace partagent encore une image entre deux expositions non apparentées (voir ci-dessous). Trois passes de remplacement ont été effectuées à ce jour (9 expositions sur 18, plus la page d'accueil) :
+- Passe 1 : page d'accueil, CRISPR-Cas9, Architecture Transformer.
+- Passe 2 : ondes gravitationnelles, vaccins ARNm, gain net de fusion (NIF).
+- Passe 3 : photovoltaïque, AlphaFold 2, réseaux électriques à stockage minéral (prospectif).
+
+Mésappariements restants (9 expositions sur 18) :
+- `galerie-ia.jpg` partagé par `informatique-frugale` (2046, prospectif) et la bannière de la salle IA.
+- `galerie-medecine.jpg` partagé par `bio-impression` (2040, prospectif) et la bannière de la salle Médecine.
+- `galerie-espace.jpg` partagé par `observatoire-lunaire` (2046, prospectif) et la bannière de la salle Espace.
+- `galerie-environnement.jpg` partagé par `traite-haute-mer` (2023) et la bannière de la salle Environnement.
+- `galerie-progres-humain.jpg` partagé par `communs-numeriques` (2006), `science-ouverte-unesco` (2021), `ouverture-musee` (2026) et la bannière de la salle Progrès Humain.
+
+Le remplacement complet reste à faire exposition par exposition.
 
 ## Polices
 
