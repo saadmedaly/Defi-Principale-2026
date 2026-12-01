@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 
 export const metadata: Metadata = {
   title: "À propos · CodeNuit 2026",
@@ -60,6 +61,55 @@ export default function AProposPage() {
               <li>Contraste conforme aux critères WCAG AA</li>
             </ul>
           </div>
+        </div>
+      </section>
+
+      <section className="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-section-lg">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div className="lg:col-span-5 flex flex-col gap-gutter-md">
+            <span className="font-label text-label-md text-dark-primary uppercase">
+              Méthode éditoriale
+            </span>
+            <h2 className="font-headline text-headline-md text-dark-on-surface text-balance">
+              Rigueur des sources, transparence des hypothèses
+            </h2>
+          </div>
+
+          <div className="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+            <div className="bg-dark-surface-container-low border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <span className="font-label text-label-sm text-dark-primary uppercase">
+                Archives vérifiées
+              </span>
+              <p className="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+                Les avancées datées de 2006 à 2026 correspondent à des faits publiquement
+                documentés — publications scientifiques, traités internationaux ratifiés ou
+                annonces officielles des institutions concernées.
+              </p>
+            </div>
+            <div className="bg-dark-surface-container-low border border-dark-outline-variant rounded-sm p-gutter-lg flex flex-col gap-gutter-sm">
+              <span className="font-label text-label-sm text-dark-tertiary uppercase">
+                Scénarios prospectifs
+              </span>
+              <p className="font-body text-body-sm text-dark-on-surface-variant text-pretty">
+                Les scénarios situés entre 2027 et 2046 sont des extrapolations pédagogiques,
+                chacune reliée à une recherche actuelle réelle via son encart « Ancrage actuel ».
+                Elles ne constituent jamais des prédictions certaines.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="mt-section-sm pt-gutter-lg border-t border-dark-outline-variant flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+          <p className="font-body text-body-sm text-dark-on-surface-variant max-w-xl text-pretty">
+            Crédits et licences des images utilisées dans ce musée : voir le fichier{" "}
+            <code className="font-label text-label-sm">CREDITS.md</code> du dépôt du projet.
+          </p>
+          <Link
+            href="/explorer"
+            className="font-body text-label-lg uppercase text-dark-primary hover:underline w-fit"
+          >
+            Retourner à l&#39;exploration
+          </Link>
         </div>
       </section>
     </>

@@ -15,8 +15,8 @@ export default function HomePage() {
       {/* 1. Hero monumental */}
       <section className="relative min-h-[720px] lg:min-h-[820px] flex items-end border-b border-dark-outline-variant overflow-hidden">
         <Image
-          src="/images/exhibits/hero-seuil-musee.jpg"
-          alt="Miroir primaire doré du télescope spatial James-Webb, symbole du seuil d'entrée du musée"
+          src="/images/exhibits/hero-accueil.jpg"
+          alt="Atrium monumental d'un musée d'architecture contemporaine, évoquant le seuil d'entrée du musée"
           fill
           priority
           loading="eager"

@@ -4,8 +4,11 @@ Les visuels générés par Google Stitch (`lh3.googleusercontent.com/aida/...`) 
 
 | Fichier local | Sujet | Auteur / Crédit | Licence | Source |
 | --- | --- | --- | --- | --- |
+| `public/images/exhibits/hero-accueil.jpg` | Atrium du musée Guggenheim Bilbao | Tony Hisgett | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Guggenheim_Atrium_2_(3834277716).jpg) |
 | `public/images/exhibits/hero-seuil-musee.jpg` | Miroir primaire du télescope spatial James-Webb | NASA/MSFC/David Higginbotham/Emmett Given | Domaine public | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:James_Webb_Space_Telescope_Mirror37.jpg) |
-| `public/images/exhibits/exhibit-crispr-detail.jpg` | Structure de l'ADN en double hélice | Mediran / Commons contributors | Domaine public | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA-structure-and-bases.png) |
+| `public/images/exhibits/exhibit-crispr-cas9.jpg` | Édition du génome par CRISPR-Cas9 (illustration) | Ernesto del Aguila III, National Human Genome Research Institute (NHGRI) | CC BY 2.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:CRISPR-Cas9_Editing_of_the_Genome_(26453307604).jpg) |
+| `public/images/exhibits/exhibit-transformer.jpg` | Schéma de l'architecture Transformer (mécanisme d'attention) | dvgodoy (Daniel Voigt Godoy, dl-visuals) | CC BY 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Transformer,_full_architecture.png) |
+| `public/images/exhibits/exhibit-crispr-detail.jpg` *(non utilisé)* | Structure de l'ADN en double hélice | Mediran / Commons contributors | Domaine public | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA-structure-and-bases.png) |
 | `public/images/exhibits/galerie-medecine.jpg` | Structure de l'ADN en double hélice | Mediran / Commons contributors | Domaine public | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:DNA-structure-and-bases.png) |
 | `public/images/exhibits/galerie-ia.jpg` | Schéma d'un réseau de neurones profond | Sven Behnke | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Deep_Learning.jpg) |
 | `public/images/exhibits/galerie-environnement.jpg` | Signature de l'Accord de Paris (COP21), New York, avril 2016 | U.S. Department of State | Domaine public | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Secretary_Kerry_Addresses_Delegates_Before_Signing_the_COP21_Climate_Change_Agreement_on_Earth_Day_in_New_York_(26307295550).jpg) |
@@ -18,9 +21,12 @@ Les visuels générés par Google Stitch (`lh3.googleusercontent.com/aida/...`) 
 
 Aucune image de substitution satisfaisante n'a dû être omise : un visuel a été trouvé pour chaque emplacement utilisé dans l'application. Les URL Stitch d'origine restent visibles dans l'export de référence conservé sous `../stitch_mus_e_des_r_ussites_de_l_humanit/` et `../stitch_export_BACKUP/` (non modifiés), à titre de mémoire de la composition et de l'éclairage visés.
 
+Les 18 expositions ne disposent pas encore chacune de sa propre image distincte : certaines catégories (IA, énergie, médecine, espace) partagent encore une image entre plusieurs expositions non apparentées. Seules trois images ont été remplacées lors de cette passe (page d'accueil, CRISPR-Cas9, Architecture Transformer) ; le remplacement complet reste à faire exposition par exposition.
+
 ## Polices
 
-- **Crimson Pro**, **Lato**, **Source Code Pro** — Google Fonts, licence Open Font License.
-- **Material Symbols Outlined** — Google Fonts, licence Apache 2.0.
+- **Crimson Pro**, **Lato**, **Source Code Pro** — Google Fonts, licence Open Font License, chargées via `next/font/google` dans `src/app/layout.tsx`.
 
-Chargées via `<link>` Google Fonts dans `src/app/layout.tsx`, comme dans l'export Stitch original.
+## Icônes
+
+- **lucide-react** — licence ISC, remplace entièrement Material Symbols (supprimé) utilisé dans l'export Stitch original.

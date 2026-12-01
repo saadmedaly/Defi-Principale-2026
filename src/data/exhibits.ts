@@ -20,7 +20,7 @@ export const exhibits: Exhibit[] = [
     category: "medecine",
     description:
       "Emmanuelle Charpentier et Jennifer Doudna ouvrent la voie au traitement ciblé des maladies génétiques héréditaires grâce à l'édition précise du génome.",
-    image: "/images/exhibits/exhibit-crispr-detail.jpg",
+    image: "/images/exhibits/exhibit-crispr-cas9.jpg",
     creators: ["Emmanuelle Charpentier", "Jennifer Doudna"],
     status: "verifiee",
   },
@@ -32,7 +32,7 @@ export const exhibits: Exhibit[] = [
     category: "ia",
     description:
       "La publication de l'architecture Transformer bouleverse le traitement automatique du langage et pose les fondations des modèles de langage contemporains.",
-    image: "/images/exhibits/galerie-ia.jpg",
+    image: "/images/exhibits/exhibit-transformer.jpg",
     status: "verifiee",
   },
   {
@@ -53,7 +53,7 @@ export const exhibits: Exhibit[] = [
     year: 2015,
     category: "espace",
     description:
-      "LIGO et Virgo détectent pour la première fois les ondes gravitationnelles prédites par Einstein, ouvrant une nouvelle fenêtre d'observation de l'univers.",
+      "L'observatoire LIGO détecte pour la première fois les ondes gravitationnelles prédites par Einstein, un siècle plus tôt, ouvrant une nouvelle fenêtre d'observation de l'univers.",
     image: "/images/exhibits/galerie-espace.jpg",
     status: "verifiee",
   },

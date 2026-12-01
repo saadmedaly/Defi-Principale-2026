@@ -113,13 +113,29 @@ export default async function ExpositionDetailPage({ params }: ExpositionPagePro
             <ul className="flex flex-col gap-gutter-sm font-body text-body-md text-dark-on-surface-variant">
               <li className="pb-gutter-sm border-b border-dark-outline-variant/60">
                 Statut :{" "}
-                {exhibit.status === "verifiee" ? "Archive vérifiée (2006–2026)" : "Prospective (horizon 2046)"}
+                {exhibit.status === "verifiee"
+                  ? "Archive vérifiée — fait documenté entre 2006 et 2026"
+                  : "Prospective — scénario spéculatif à l'horizon 2046"}
               </li>
               <li className="pb-gutter-sm border-b border-dark-outline-variant/60">
                 Thématique : {categoryLabels[exhibit.category]}
               </li>
-              <li>Année de référence : {exhibit.year}</li>
+              <li className={exhibit.creators ? "pb-gutter-sm border-b border-dark-outline-variant/60" : ""}>
+                Année de référence : {exhibit.year}
+              </li>
+              {exhibit.creators && (
+                <li>
+                  {exhibit.creators.length > 1 ? "Contributrices et contributeurs" : "Contribution"} :{" "}
+                  {exhibit.creators.join(" · ")}
+                </li>
+              )}
             </ul>
+            {exhibit.status === "prospective" && (
+              <p className="font-body text-body-sm text-dark-on-surface-variant pt-gutter-sm border-t border-dark-outline-variant text-pretty">
+                Cette fiche décrit une hypothèse pédagogique, non un fait établi. Consultez l&#39;encart
+                « Ancrage actuel » ci-contre pour la recherche réelle qui la motive.
+              </p>
+            )}
           </aside>
         </div>
       </section>
