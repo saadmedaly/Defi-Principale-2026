@@ -23,13 +23,22 @@ const sourceCodePro = Source_Code_Pro({
   weight: ["400", "500"],
 });
 
+const siteTitle = "Musée des Réussites de l'Humanité · 2006–2046";
+const siteDescription =
+  "Un musée numérique immersif présentant les réussites vérifiées de l'humanité entre 2006 et 2026, et des scénarios prospectifs crédibles pour 2046. Projet CodeNuit — La Nuit de l'Info 2026.";
+
 export const metadata: Metadata = {
   title: {
-    default: "Musée des Réussites de l'Humanité · 2006–2046",
+    default: siteTitle,
     template: "%s · Musée des Réussites de l'Humanité",
   },
-  description:
-    "Un musée numérique immersif présentant les réussites vérifiées de l'humanité entre 2006 et 2026, et des scénarios prospectifs crédibles pour 2046. Projet CodeNuit — La Nuit de l'Info 2026.",
+  description: siteDescription,
+  openGraph: {
+    title: siteTitle,
+    description: siteDescription,
+    locale: "fr_FR",
+    type: "website",
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

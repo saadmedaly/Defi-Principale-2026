@@ -81,7 +81,7 @@ export default function HomePage() {
               </div>
               <Link
                 href="/chronologie"
-                className="inline-flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant text-dark-primary hover:underline"
+                className="inline-flex items-center justify-between pt-gutter-sm border-t border-dark-outline-variant text-dark-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
               >
                 <span className="font-body text-label-lg uppercase">Ouvrir la frise chronologique</span>
                 <Timeline className="w-5 h-5" aria-hidden="true" />
@@ -157,7 +157,7 @@ export default function HomePage() {
           </div>
           <Link
             href="/explorer"
-            className="inline-flex items-center gap-gutter-xs text-dark-primary uppercase tracking-wider hover:underline"
+            className="inline-flex items-center gap-gutter-xs text-dark-primary uppercase tracking-wider hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
           >
             <span className="font-body text-label-lg">Voir toutes les galeries</span>
             <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -200,7 +200,7 @@ export default function HomePage() {
               <Link
                 key={hall.id}
                 href={`/salles#${hall.id}`}
-                className="group bg-dark-surface-container-low border border-dark-outline-variant rounded-sm p-gutter-lg flex items-center justify-between transition-colors duration-state-change hover:border-accent"
+                className="group bg-dark-surface-container-low border border-dark-outline-variant rounded-sm p-gutter-lg flex items-center justify-between transition-colors duration-state-change hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
               >
                 <div className="flex flex-col gap-gutter-xs">
                   <span className="font-label text-label-sm text-dark-primary uppercase">{hall.eyebrow}</span>

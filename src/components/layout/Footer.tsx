@@ -20,22 +20,22 @@ export default function Footer() {
             <span className="font-label text-label-md text-dark-primary uppercase">Parcours</span>
             <ul className="flex flex-col gap-gutter-xs">
               <li>
-                <Link href="/" className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">
+                <Link href="/" className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm">
                   Entrée du Musée
                 </Link>
               </li>
               <li>
-                <Link href="/explorer" className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">
+                <Link href="/explorer" className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm">
                   Explorer les 6 Salles
                 </Link>
               </li>
               <li>
-                <Link href="/chronologie" className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">
+                <Link href="/chronologie" className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm">
                   Chronologie 2006–2046
                 </Link>
               </li>
               <li>
-                <Link href="/visite-guidee" className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary">
+                <Link href="/visite-guidee" className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm">
                   Visite guidée
                 </Link>
               </li>
@@ -48,8 +48,8 @@ export default function Footer() {
               {Object.entries(categoryLabels).map(([slug, label]) => (
                 <li key={slug}>
                   <Link
-                    href={`/explorer#${slug}`}
-                    className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary"
+                    href="/explorer#recherche"
+                    className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
                   >
                     {label}
                   </Link>

@@ -24,7 +24,7 @@ export default function HallTabs({ halls }: { halls: Hall[] }) {
             role="tab"
             aria-selected={activeHall.id === hall.id}
             onClick={() => setActiveId(hall.id)}
-            className={`px-gutter-md py-gutter-sm rounded-sm border font-label text-label-sm uppercase transition-colors duration-state-change ${
+            className={`px-gutter-md py-gutter-sm rounded-sm border font-label text-label-sm uppercase transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${
               activeHall.id === hall.id
                 ? "border-accent bg-dark-surface-container-high text-dark-primary"
                 : "border-dark-outline-variant text-dark-on-surface-variant hover:border-accent"
@@ -56,7 +56,7 @@ export default function HallTabs({ halls }: { halls: Hall[] }) {
             </span>
             <Link
               href="/explorer"
-              className="inline-flex items-center gap-gutter-xs text-dark-primary uppercase tracking-wider hover:underline"
+              className="inline-flex items-center gap-gutter-xs text-dark-primary uppercase tracking-wider hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
             >
               <span className="font-body text-label-lg">Explorer toute la galerie</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />

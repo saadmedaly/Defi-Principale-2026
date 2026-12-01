@@ -38,7 +38,7 @@ export default function Header() {
                 key={link.href}
                 href={link.href}
                 aria-current={isActive ? "page" : undefined}
-                className={`py-gutter-xs border-b-2 transition-colors duration-state-change ${
+                className={`py-gutter-xs border-b-2 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${
                   isActive
                     ? "border-dark-primary text-dark-primary"
                     : "border-transparent text-dark-on-surface-variant hover:text-dark-on-surface"
@@ -63,7 +63,7 @@ export default function Header() {
             aria-label={open ? "Fermer le menu" : "Ouvrir le menu"}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
-            className="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-dark-outline-variant text-dark-on-surface"
+            className="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-sm border border-dark-outline-variant text-dark-on-surface focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
           >
             {open ? <X className="w-5 h-5" aria-hidden="true" /> : <Menu className="w-5 h-5" aria-hidden="true" />}
           </button>
@@ -83,7 +83,7 @@ export default function Header() {
                   key={link.href}
                   href={link.href}
                   onClick={() => setOpen(false)}
-                  className={`py-gutter-sm font-body text-label-lg uppercase ${
+                  className={`py-gutter-sm font-body text-label-lg uppercase focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm ${
                     isActive ? "text-dark-primary" : "text-dark-on-surface-variant"
                   }`}
                 >

@@ -29,7 +29,7 @@ export default function GuidedTour({ steps }: { steps: Exhibit[] }) {
               onClick={() => setIndex(i)}
               aria-current={i === index}
               aria-label={`Aller à l'étape ${i + 1} : ${step.title}`}
-              className={`h-2 flex-1 rounded-full transition-colors duration-state-change ${
+              className={`h-2 flex-1 rounded-full transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${
                 i === index
                   ? "bg-dark-primary"
                   : i < index
@@ -60,7 +60,7 @@ export default function GuidedTour({ steps }: { steps: Exhibit[] }) {
           </p>
           <Link
             href={`/exposition/${current.slug}`}
-            className="font-body text-label-lg uppercase text-dark-primary hover:underline w-fit"
+            className="font-body text-label-lg uppercase text-dark-primary hover:underline w-fit focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
           >
             Consulter la fiche complète
           </Link>
@@ -72,7 +72,7 @@ export default function GuidedTour({ steps }: { steps: Exhibit[] }) {
           type="button"
           onClick={() => setIndex((i) => Math.max(0, i - 1))}
           disabled={isFirst}
-          className="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm border border-dark-outline-variant text-dark-on-surface uppercase tracking-wider disabled:opacity-40 disabled:cursor-not-allowed hover:border-accent hover:text-dark-primary transition-colors duration-state-change"
+          className="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm border border-dark-outline-variant text-dark-on-surface uppercase tracking-wider disabled:opacity-40 disabled:cursor-not-allowed hover:border-accent hover:text-dark-primary transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
         >
           <ChevronLeft className="w-4 h-4" aria-hidden="true" />
           <span className="font-body text-label-lg">Précédent</span>
@@ -81,7 +81,7 @@ export default function GuidedTour({ steps }: { steps: Exhibit[] }) {
         {isLast ? (
           <Link
             href="/explorer"
-            className="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-dark-primary text-dark-on-primary uppercase tracking-wider hover:opacity-90 transition-colors duration-state-change"
+            className="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-dark-primary text-dark-on-primary uppercase tracking-wider hover:opacity-90 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
           >
             <span className="font-body text-label-lg">Terminer la visite</span>
           </Link>
@@ -89,7 +89,7 @@ export default function GuidedTour({ steps }: { steps: Exhibit[] }) {
           <button
             type="button"
             onClick={() => setIndex((i) => Math.min(total - 1, i + 1))}
-            className="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-dark-primary text-dark-on-primary uppercase tracking-wider hover:opacity-90 transition-colors duration-state-change"
+            className="inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-sm bg-dark-primary text-dark-on-primary uppercase tracking-wider hover:opacity-90 transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
           >
             <span className="font-body text-label-lg">Suivant</span>
             <ChevronRight className="w-4 h-4" aria-hidden="true" />

@@ -73,7 +73,7 @@ export default function Futur2046Page() {
                 )}
                 <Link
                   href={`/exposition/${exhibit.slug}`}
-                  className="font-body text-label-lg uppercase text-dark-primary hover:underline w-fit pt-gutter-xs"
+                  className="font-body text-label-lg uppercase text-dark-primary hover:underline w-fit pt-gutter-xs focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
                 >
                   Consulter la fiche
                 </Link>

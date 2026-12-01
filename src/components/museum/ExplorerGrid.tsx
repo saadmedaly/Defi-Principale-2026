@@ -75,7 +75,7 @@ export default function ExplorerGrid({ exhibits }: ExplorerGridProps) {
               role="tab"
               aria-selected={period === value}
               onClick={() => setPeriod(value)}
-              className={`px-gutter-md py-gutter-xs rounded-full border font-label text-label-sm uppercase transition-colors duration-state-change ${
+              className={`px-gutter-md py-gutter-xs rounded-full border font-label text-label-sm uppercase transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${
                 period === value
                   ? "border-accent bg-dark-surface-container-high text-dark-primary"
                   : "border-dark-outline-variant text-dark-on-surface-variant hover:border-accent"
@@ -95,7 +95,7 @@ export default function ExplorerGrid({ exhibits }: ExplorerGridProps) {
                 type="button"
                 aria-pressed={active}
                 onClick={() => toggleCategory(value)}
-                className={`px-gutter-md py-gutter-xs rounded-full border font-label text-label-sm uppercase transition-colors duration-state-change ${
+                className={`px-gutter-md py-gutter-xs rounded-full border font-label text-label-sm uppercase transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${
                   active
                     ? "border-accent bg-dark-surface-container-high text-dark-primary"
                     : "border-dark-outline-variant text-dark-on-surface-variant hover:border-accent"
@@ -109,7 +109,7 @@ export default function ExplorerGrid({ exhibits }: ExplorerGridProps) {
             <button
               type="button"
               onClick={resetFilters}
-              className="px-gutter-md py-gutter-xs rounded-full border border-dark-outline-variant text-dark-outline font-label text-label-sm uppercase hover:text-dark-primary hover:border-accent"
+              className="px-gutter-md py-gutter-xs rounded-full border border-dark-outline-variant text-dark-outline font-label text-label-sm uppercase hover:text-dark-primary hover:border-accent focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent"
             >
               Réinitialiser
             </button>
@@ -128,7 +128,7 @@ export default function ExplorerGrid({ exhibits }: ExplorerGridProps) {
           <button
             type="button"
             onClick={resetFilters}
-            className="font-body text-label-lg uppercase text-dark-primary hover:underline"
+            className="font-body text-label-lg uppercase text-dark-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
           >
             Réinitialiser les filtres
           </button>

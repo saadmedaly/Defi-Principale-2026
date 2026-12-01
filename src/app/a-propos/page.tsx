@@ -106,7 +106,7 @@ export default function AProposPage() {
           </p>
           <Link
             href="/explorer"
-            className="font-body text-label-lg uppercase text-dark-primary hover:underline w-fit"
+            className="font-body text-label-lg uppercase text-dark-primary hover:underline w-fit focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
           >
             Retourner à l&#39;exploration
           </Link>

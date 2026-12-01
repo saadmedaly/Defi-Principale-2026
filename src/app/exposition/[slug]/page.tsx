@@ -40,7 +40,7 @@ export default async function ExpositionDetailPage({ params }: ExpositionPagePro
       <nav aria-label="Fil d'Ariane" className="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin pt-gutter-lg">
         <ol className="flex items-center gap-gutter-xs font-label text-label-sm text-dark-outline uppercase">
           <li>
-            <Link href="/explorer" className="hover:text-dark-primary">
+            <Link href="/explorer" className="hover:text-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm">
               Explorer
             </Link>
           </li>
@@ -147,7 +147,7 @@ export default async function ExpositionDetailPage({ params }: ExpositionPagePro
           </h2>
           <Link
             href="/explorer"
-            className="hidden sm:inline-flex items-center gap-gutter-xs text-dark-primary uppercase tracking-wider hover:underline"
+            className="hidden sm:inline-flex items-center gap-gutter-xs text-dark-primary uppercase tracking-wider hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
           >
             <span className="font-body text-label-lg">Toutes les galeries</span>
             <ArrowRight className="w-4 h-4" aria-hidden="true" />

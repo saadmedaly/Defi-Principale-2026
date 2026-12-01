@@ -59,7 +59,7 @@ export default function TimelineExplorer({ years, exhibitsByYear }: TimelineExpl
         <button
           type="button"
           onClick={() => setActiveCategory("tous")}
-          className={`px-gutter-md py-gutter-xs rounded-full border font-label text-label-sm uppercase ${
+          className={`px-gutter-md py-gutter-xs rounded-full border font-label text-label-sm uppercase focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${
             activeCategory === "tous"
               ? "border-accent bg-dark-surface-container-high text-dark-primary"
               : "border-dark-outline-variant text-dark-on-surface-variant hover:border-accent"
@@ -72,7 +72,7 @@ export default function TimelineExplorer({ years, exhibitsByYear }: TimelineExpl
             key={value}
             type="button"
             onClick={() => setActiveCategory(value as ExhibitCategory)}
-            className={`px-gutter-md py-gutter-xs rounded-full border font-label text-label-sm uppercase ${
+            className={`px-gutter-md py-gutter-xs rounded-full border font-label text-label-sm uppercase focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${
               activeCategory === value
                 ? "border-accent bg-dark-surface-container-high text-dark-primary"
                 : "border-dark-outline-variant text-dark-on-surface-variant hover:border-accent"
@@ -103,7 +103,7 @@ export default function TimelineExplorer({ years, exhibitsByYear }: TimelineExpl
               tabIndex={isActive ? 0 : -1}
               onClick={() => selectYear(year)}
               onKeyDown={(e) => handleKeyDown(e, index)}
-              className={`shrink-0 px-gutter-lg py-gutter-sm rounded-sm border font-label text-label-md tabular-nums transition-colors duration-state-change ${
+              className={`shrink-0 px-gutter-lg py-gutter-sm rounded-sm border font-label text-label-md tabular-nums transition-colors duration-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent ${
                 isActive
                   ? "border-accent bg-dark-surface-container-high text-dark-primary"
                   : "border-dark-outline-variant text-dark-on-surface-variant hover:border-accent"
@@ -140,7 +140,7 @@ export default function TimelineExplorer({ years, exhibitsByYear }: TimelineExpl
             </p>
             <Link
               href={`/exposition/${mainExhibit.slug}`}
-              className="inline-flex items-center gap-gutter-xs text-dark-primary uppercase tracking-wider hover:underline w-fit"
+              className="inline-flex items-center gap-gutter-xs text-dark-primary uppercase tracking-wider hover:underline w-fit focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
             >
               <span className="font-body text-label-lg">Consulter la fiche</span>
             </Link>
@@ -155,7 +155,7 @@ export default function TimelineExplorer({ years, exhibitsByYear }: TimelineExpl
                     <Link
                       key={e.id}
                       href={`/exposition/${e.slug}`}
-                      className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary underline"
+                      className="font-body text-body-sm text-dark-on-surface-variant hover:text-dark-primary underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent rounded-sm"
                     >
                       {e.title}
                     </Link>
